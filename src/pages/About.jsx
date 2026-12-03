@@ -20,7 +20,7 @@ function About() {
               <div className="flex items-center gap-3">
                 <span className="h-px w-8 bg-black" />
 
-                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                   About Blue Scouts Group
                 </span>
               </div>
@@ -35,7 +35,7 @@ function About() {
             </div>
 
             <div className="lg:col-span-4">
-              <p className="max-w-md text-base leading-7 text-black/55 sm:text-lg sm:leading-8">
+              <p className="max-w-md text-base leading-7 text-black/65 sm:text-lg sm:leading-8">
                 Blue Scouts Group works with data, technology and software to
                 create systems that make complex information easier to
                 process, analyze and use.
@@ -55,7 +55,7 @@ function About() {
               <div className="flex items-center gap-3">
                 <span className="h-px w-8 bg-black" />
 
-                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                   Who We Are
                 </span>
               </div>
@@ -72,14 +72,14 @@ function About() {
                 software and analytical workflows.
               </p>
 
-              <p className="mt-6 max-w-2xl text-base leading-7 text-black/50">
+              <p className="mt-6 max-w-2xl text-base leading-7 text-black/65">
                 Our work spans data processing, information extraction,
                 analysis and software development. The goal is simple:
                 transform difficult information into structured outputs that
                 people can understand and work with.
               </p>
 
-              <p className="mt-6 max-w-2xl text-base leading-7 text-black/50">
+              <p className="mt-6 max-w-2xl text-base leading-7 text-black/65">
                 We approach each problem from the underlying data and
                 requirements first, then design the technology needed to
                 deliver a practical solution.
@@ -98,7 +98,7 @@ function About() {
             <div className="flex items-center gap-3">
               <span className="h-px w-8 bg-black" />
 
-              <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+              <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                 What We Believe
               </span>
             </div>
@@ -120,7 +120,7 @@ function About() {
                 Information
               </h3>
 
-              <p className="mt-4 text-sm leading-6 text-black/55">
+              <p className="mt-4 text-sm leading-6 text-black/65">
                 Every solution begins with understanding the information
                 involved, where it comes from and how it should be used.
               </p>
@@ -137,7 +137,7 @@ function About() {
                 Analysis
               </h3>
 
-              <p className="mt-4 text-sm leading-6 text-black/55">
+              <p className="mt-4 text-sm leading-6 text-black/65">
                 Structured analysis helps turn large or complex information
                 into something more useful and understandable.
               </p>
@@ -154,7 +154,7 @@ function About() {
                 Clarity
               </h3>
 
-              <p className="mt-4 text-sm leading-6 text-black/55">
+              <p className="mt-4 text-sm leading-6 text-black/65">
                 The final system should make information easier to access,
                 interpret and act upon.
               </p>
@@ -173,7 +173,7 @@ function About() {
               <div className="flex items-center gap-3">
                 <span className="h-px w-8 bg-black" />
 
-                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                   How We Build
                 </span>
               </div>
@@ -182,7 +182,7 @@ function About() {
                 Connecting data, technology and analysis.
               </h2>
 
-              <p className="mt-6 max-w-md text-base leading-7 text-black/50">
+              <p className="mt-6 max-w-md text-base leading-7 text-black/65">
                 We treat the data layer, software layer and analytical layer
                 as connected parts of the same solution.
               </p>
@@ -194,7 +194,7 @@ function About() {
                 <div className="bg-white p-8 sm:p-10">
                   <div className="flex items-start justify-between gap-8">
                     <div>
-                      <span className="text-xs font-medium tracking-[0.18em] text-black/35">
+                      <span className="text-xs font-medium tracking-[0.18em] text-black/60">
                         01
                       </span>
 
@@ -202,7 +202,7 @@ function About() {
                         Data
                       </h3>
 
-                      <p className="mt-4 max-w-xl text-sm leading-6 text-black/55">
+                      <p className="mt-4 max-w-xl text-sm leading-6 text-black/65">
                         We design reliable ways to collect, process, structure
                         and store information.
                       </p>
@@ -211,7 +211,7 @@ function About() {
                     <Database
                       size={25}
                       strokeWidth={1.5}
-                      className="shrink-0 text-black/35"
+                      className="shrink-0 text-black/60"
                     />
                   </div>
                 </div>
@@ -220,7 +220,7 @@ function About() {
                 <div className="bg-white p-8 sm:p-10">
                   <div className="flex items-start justify-between gap-8">
                     <div>
-                      <span className="text-xs font-medium tracking-[0.18em] text-black/35">
+                      <span className="text-xs font-medium tracking-[0.18em] text-black/60">
                         02
                       </span>
 
@@ -228,7 +228,7 @@ function About() {
                         Technology
                       </h3>
 
-                      <p className="mt-4 max-w-xl text-sm leading-6 text-black/55">
+                      <p className="mt-4 max-w-xl text-sm leading-6 text-black/65">
                         We build the software, backend services and interfaces
                         required to turn the underlying data flow into a
                         working product.
@@ -238,7 +238,7 @@ function About() {
                     <Layers3
                       size={25}
                       strokeWidth={1.5}
-                      className="shrink-0 text-black/35"
+                      className="shrink-0 text-black/60"
                     />
                   </div>
                 </div>
@@ -247,7 +247,7 @@ function About() {
                 <div className="bg-white p-8 sm:p-10">
                   <div className="flex items-start justify-between gap-8">
                     <div>
-                      <span className="text-xs font-medium tracking-[0.18em] text-black/35">
+                      <span className="text-xs font-medium tracking-[0.18em] text-black/60">
                         03
                       </span>
 
@@ -255,7 +255,7 @@ function About() {
                         Analysis
                       </h3>
 
-                      <p className="mt-4 max-w-xl text-sm leading-6 text-black/55">
+                      <p className="mt-4 max-w-xl text-sm leading-6 text-black/65">
                         We apply analytical methods where they add value,
                         helping transform processed information into useful
                         outputs.
@@ -265,7 +265,7 @@ function About() {
                     <Brain
                       size={25}
                       strokeWidth={1.5}
-                      className="shrink-0 text-black/35"
+                      className="shrink-0 text-black/60"
                     />
                   </div>
                 </div>
@@ -285,7 +285,7 @@ function About() {
               <div className="flex items-center gap-3">
                 <span className="h-px w-8 bg-black" />
 
-                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                   Our Focus
                 </span>
               </div>
@@ -303,43 +303,43 @@ function About() {
 
               <div className="mt-10 grid gap-8 sm:grid-cols-2">
                 <div className="border-t border-black/10 pt-5">
-                  <span className="text-xs uppercase tracking-[0.18em] text-black/35">
+                  <span className="text-xs uppercase tracking-[0.18em] text-black/60">
                     Data Systems
                   </span>
 
-                  <p className="mt-3 text-sm leading-6 text-black/55">
+                  <p className="mt-3 text-sm leading-6 text-black/65">
                     Reliable data pipelines and structured information flows.
                   </p>
                 </div>
 
                 <div className="border-t border-black/10 pt-5">
-                  <span className="text-xs uppercase tracking-[0.18em] text-black/35">
+                  <span className="text-xs uppercase tracking-[0.18em] text-black/60">
                     Analytical Systems
                   </span>
 
-                  <p className="mt-3 text-sm leading-6 text-black/55">
+                  <p className="mt-3 text-sm leading-6 text-black/65">
                     Workflows that help examine complex information and
                     identify useful patterns.
                   </p>
                 </div>
 
                 <div className="border-t border-black/10 pt-5">
-                  <span className="text-xs uppercase tracking-[0.18em] text-black/35">
+                  <span className="text-xs uppercase tracking-[0.18em] text-black/60">
                     Software
                   </span>
 
-                  <p className="mt-3 text-sm leading-6 text-black/55">
+                  <p className="mt-3 text-sm leading-6 text-black/65">
                     Interfaces and backend systems designed around practical
                     requirements.
                   </p>
                 </div>
 
                 <div className="border-t border-black/10 pt-5">
-                  <span className="text-xs uppercase tracking-[0.18em] text-black/35">
+                  <span className="text-xs uppercase tracking-[0.18em] text-black/60">
                     Decision Support
                   </span>
 
-                  <p className="mt-3 text-sm leading-6 text-black/55">
+                  <p className="mt-3 text-sm leading-6 text-black/65">
                     Structured outputs that make complex information easier to
                     review and use.
                   </p>
@@ -358,7 +358,7 @@ function About() {
           <div className="border-t border-black/10 pt-12">
             <div className="grid gap-10 lg:grid-cols-12 lg:items-end">
               <div className="lg:col-span-8">
-                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/40">
+                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                   Work With Us
                 </span>
 
@@ -366,7 +366,7 @@ function About() {
                   Let's build something useful.
                 </h2>
 
-                <p className="mt-6 max-w-2xl text-base leading-7 text-black/50">
+                <p className="mt-6 max-w-2xl text-base leading-7 text-black/65">
                   Have a complex data, software or analytical problem? Tell us
                   what you are trying to solve and we can explore the right
                   approach.

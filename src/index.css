@@ -1,5 +1,15 @@
 @import "tailwindcss";
 
+/*
+  Brand colours (Blue Scouts Group): "black" across the site is the brand
+  navy, so every heading, button, border and dark section turns navy with
+  one setting. Accent blue marks focus rings.
+*/
+@theme {
+  --color-black: #13254d;
+  --color-accent: #2f5bea;
+}
+
 :root {
   font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
     sans-serif;
@@ -10,7 +20,7 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
-  color: #000;
+  color: #13254d;
   background: #fff;
 }
 
@@ -26,7 +36,7 @@ body {
   margin: 0;
   min-width: 320px;
   background: #fff;
-  color: #000;
+  color: #13254d;
 }
 
 /*
@@ -34,7 +44,7 @@ body {
   Keeps focus clearly visible without affecting mouse users.
 */
 :focus-visible {
-  outline: 2px solid #000;
+  outline: 2px solid #2f5bea;
   outline-offset: 4px;
 }
 

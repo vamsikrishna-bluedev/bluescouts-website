@@ -85,14 +85,14 @@ export default function Contact() {
 
           <div className="mt-16 grid gap-6 border-t border-black/10 pt-8 sm:grid-cols-2 lg:grid-cols-3">
             <div>
-              <p className="text-xs font-medium uppercase tracking-[0.16em] text-black/40">
+              <p className="text-xs font-medium uppercase tracking-[0.16em] text-black/60">
                 Company
               </p>
               <p className="mt-3 text-lg font-medium">Blue Scouts Group</p>
             </div>
 
             <div>
-              <p className="text-xs font-medium uppercase tracking-[0.16em] text-black/40">
+              <p className="text-xs font-medium uppercase tracking-[0.16em] text-black/60">
                 Email
               </p>
               <a
@@ -105,7 +105,7 @@ export default function Contact() {
             </div>
 
             <div>
-              <p className="text-xs font-medium uppercase tracking-[0.16em] text-black/40">
+              <p className="text-xs font-medium uppercase tracking-[0.16em] text-black/60">
                 Focus
               </p>
               <p className="mt-3 text-lg font-medium">
@@ -120,7 +120,7 @@ export default function Contact() {
       <section className="border-b border-black/10">
         <div className="mx-auto grid max-w-7xl gap-12 px-6 py-20 sm:px-8 lg:grid-cols-[1fr_1.1fr] lg:px-12 lg:py-28">
           <div>
-            <p className="text-xs font-medium uppercase tracking-[0.18em] text-black/40">
+            <p className="text-xs font-medium uppercase tracking-[0.18em] text-black/60">
               Get in touch
             </p>
 
@@ -157,7 +157,7 @@ export default function Contact() {
       <section className="border-b border-black/10">
         <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-12 lg:py-28">
           <div className="max-w-2xl">
-            <p className="text-xs font-medium uppercase tracking-[0.18em] text-black/40">
+            <p className="text-xs font-medium uppercase tracking-[0.18em] text-black/60">
               What we can discuss
             </p>
 
@@ -192,7 +192,7 @@ export default function Contact() {
                     {area.title}
                   </h3>
 
-                  <p className="mt-3 max-w-md text-sm leading-6 text-black/55">
+                  <p className="mt-3 max-w-md text-sm leading-6 text-black/65">
                     {area.description}
                   </p>
                 </div>
@@ -207,7 +207,7 @@ export default function Contact() {
         <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-12 lg:py-28">
           <div className="grid gap-14 lg:grid-cols-[0.8fr_1.2fr]">
             <div>
-              <p className="text-xs font-medium uppercase tracking-[0.18em] text-black/40">
+              <p className="text-xs font-medium uppercase tracking-[0.18em] text-black/60">
                 Our approach
               </p>
 
@@ -224,13 +224,13 @@ export default function Contact() {
                   key={step.number}
                   className="grid gap-4 py-7 sm:grid-cols-[80px_1fr] sm:gap-8"
                 >
-                  <span className="text-sm font-medium text-black/35">
+                  <span className="text-sm font-medium text-black/60">
                     {step.number}
                   </span>
 
                   <div>
                     <h3 className="text-xl font-semibold">{step.title}</h3>
-                    <p className="mt-2 max-w-xl text-sm leading-6 text-black/55">
+                    <p className="mt-2 max-w-xl text-sm leading-6 text-black/65">
                       {step.description}
                     </p>
                   </div>
@@ -252,7 +252,7 @@ export default function Contact() {
 
               <div>
                 <h3 className="font-semibold">Direct communication</h3>
-                <p className="mt-1 max-w-xl text-sm leading-6 text-black/55">
+                <p className="mt-1 max-w-xl text-sm leading-6 text-black/65">
                   We keep the first step simple. Contact us directly by email
                   rather than collecting your information through a website
                   form.
@@ -280,7 +280,7 @@ export default function Contact() {
               className="group border border-black/10 p-8 transition-colors hover:bg-black/[0.025] sm:p-10"
             >
               <div className="flex items-center justify-between">
-                <span className="text-xs font-medium uppercase tracking-[0.16em] text-black/40">
+                <span className="text-xs font-medium uppercase tracking-[0.16em] text-black/60">
                   Explore
                 </span>
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
@@ -290,7 +290,7 @@ export default function Contact() {
                 Our Solutions
               </h3>
 
-              <p className="mt-3 max-w-md text-sm leading-6 text-black/55">
+              <p className="mt-3 max-w-md text-sm leading-6 text-black/65">
                 Explore how we approach data, technology, analysis and
                 decision support.
               </p>
@@ -301,7 +301,7 @@ export default function Contact() {
               className="group bg-black p-8 text-white transition-transform hover:-translate-y-0.5 sm:p-10"
             >
               <div className="flex items-center justify-between">
-                <span className="text-xs font-medium uppercase tracking-[0.16em] text-white/45">
+                <span className="text-xs font-medium uppercase tracking-[0.16em] text-white/60">
                   Product
                 </span>
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
@@ -311,7 +311,7 @@ export default function Contact() {
                 Stock Analysis
               </h3>
 
-              <p className="mt-3 max-w-md text-sm leading-6 text-white/55">
+              <p className="mt-3 max-w-md text-sm leading-6 text-white/70">
                 Explore our work around market data, analysis and structured
                 decision support.
               </p>

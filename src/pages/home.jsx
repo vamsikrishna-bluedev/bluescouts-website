@@ -24,7 +24,7 @@ function Home() {
               <div className="flex items-center gap-3">
                 <span className="h-px w-8 bg-black" />
 
-                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                   Data • Analysis • Technology
                 </span>
               </div>
@@ -39,7 +39,7 @@ function Home() {
             </div>
 
             <div className="lg:col-span-4">
-              <p className="max-w-md text-base leading-7 text-black/55 sm:text-lg sm:leading-8">
+              <p className="max-w-md text-base leading-7 text-black/65 sm:text-lg sm:leading-8">
                 Blue Scouts Group develops data-driven solutions that
                 transform complex information into meaningful analysis and
                 useful decision support.
@@ -69,14 +69,14 @@ function Home() {
           </div>
 
           <div className="mt-20 flex items-center justify-between border-t border-black/10 pt-6">
-            <span className="text-xs uppercase tracking-[0.18em] text-black/35">
+            <span className="text-xs uppercase tracking-[0.18em] text-black/60">
               Blue Scouts Group
             </span>
 
             <ArrowDown
               size={18}
               strokeWidth={1.5}
-              className="text-black/35"
+              className="text-black/60"
             />
           </div>
         </div>
@@ -92,7 +92,7 @@ function Home() {
               <div className="flex items-center gap-3">
                 <span className="h-px w-8 bg-black" />
 
-                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                   Who We Are
                 </span>
               </div>
@@ -109,7 +109,7 @@ function Home() {
                 complex information.
               </p>
 
-              <p className="mt-6 max-w-2xl text-base leading-7 text-black/50">
+              <p className="mt-6 max-w-2xl text-base leading-7 text-black/65">
                 From data processing and extraction to analytical workflows
                 and decision support, our focus is on making information
                 easier to work with and understand.
@@ -140,7 +140,7 @@ function Home() {
             <div className="flex items-center gap-3">
               <span className="h-px w-8 bg-black" />
 
-              <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+              <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                 What We Do
               </span>
             </div>
@@ -149,7 +149,7 @@ function Home() {
               From raw information to useful analysis.
             </h2>
 
-            <p className="mt-6 max-w-2xl text-base leading-7 text-black/50">
+            <p className="mt-6 max-w-2xl text-base leading-7 text-black/65">
               We combine data, software and analytical methods to create
               systems that organize complex information and turn it into
               practical outputs.
@@ -161,7 +161,7 @@ function Home() {
             <div className="bg-white p-8 lg:p-9">
               <Database size={26} strokeWidth={1.5} />
 
-              <span className="mt-14 block text-xs tracking-[0.18em] text-black/35">
+              <span className="mt-14 block text-xs tracking-[0.18em] text-black/60">
                 01
               </span>
 
@@ -169,7 +169,7 @@ function Home() {
                 Data Processing
               </h3>
 
-              <p className="mt-3 text-sm leading-6 text-black/55">
+              <p className="mt-3 text-sm leading-6 text-black/65">
                 Organizing and preparing complex data so it can be used
                 consistently across analytical workflows.
               </p>
@@ -179,7 +179,7 @@ function Home() {
             <div className="bg-white p-8 lg:p-9">
               <ScanText size={26} strokeWidth={1.5} />
 
-              <span className="mt-14 block text-xs tracking-[0.18em] text-black/35">
+              <span className="mt-14 block text-xs tracking-[0.18em] text-black/60">
                 02
               </span>
 
@@ -187,7 +187,7 @@ function Home() {
                 Data Extraction
               </h3>
 
-              <p className="mt-3 text-sm leading-6 text-black/55">
+              <p className="mt-3 text-sm leading-6 text-black/65">
                 Extracting useful information from documents, images and
                 other supported sources.
               </p>
@@ -197,7 +197,7 @@ function Home() {
             <div className="bg-white p-8 lg:p-9">
               <BarChart3 size={26} strokeWidth={1.5} />
 
-              <span className="mt-14 block text-xs tracking-[0.18em] text-black/35">
+              <span className="mt-14 block text-xs tracking-[0.18em] text-black/60">
                 03
               </span>
 
@@ -205,7 +205,7 @@ function Home() {
                 Data Analysis
               </h3>
 
-              <p className="mt-3 text-sm leading-6 text-black/55">
+              <p className="mt-3 text-sm leading-6 text-black/65">
                 Examining processed information to identify patterns,
                 relationships and relevant signals.
               </p>
@@ -215,7 +215,7 @@ function Home() {
             <div className="bg-white p-8 lg:p-9">
               <Brain size={26} strokeWidth={1.5} />
 
-              <span className="mt-14 block text-xs tracking-[0.18em] text-black/35">
+              <span className="mt-14 block text-xs tracking-[0.18em] text-black/60">
                 04
               </span>
 
@@ -223,7 +223,7 @@ function Home() {
                 Decision Support
               </h3>
 
-              <p className="mt-3 text-sm leading-6 text-black/55">
+              <p className="mt-3 text-sm leading-6 text-black/65">
                 Presenting structured outputs that help people review
                 information and make better-informed decisions.
               </p>
@@ -243,7 +243,7 @@ function Home() {
               <div className="flex items-center gap-3">
                 <span className="h-px w-8 bg-black" />
 
-                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                   Featured Product
                 </span>
               </div>
@@ -254,13 +254,13 @@ function Home() {
                 built around the data.
               </h2>
 
-              <p className="mt-6 max-w-xl text-base leading-7 text-black/55">
+              <p className="mt-6 max-w-xl text-base leading-7 text-black/65">
                 Our Stock Analysis platform brings together market data,
                 extracted information and analytical processing to create a
                 structured view of a stock.
               </p>
 
-              <p className="mt-5 max-w-xl text-base leading-7 text-black/45">
+              <p className="mt-5 max-w-xl text-base leading-7 text-black/60">
                 The workflow is designed to move from data collection and
                 extraction through processing and analysis toward structured
                 decision support.
@@ -285,7 +285,7 @@ function Home() {
                 {/* Header */}
                 <div className="flex items-center justify-between border-b border-black/10 p-6">
                   <div>
-                    <span className="text-xs uppercase tracking-[0.18em] text-black/35">
+                    <span className="text-xs uppercase tracking-[0.18em] text-black/60">
                       Stock Analysis
                     </span>
 
@@ -297,7 +297,7 @@ function Home() {
                   <LineChart
                     size={22}
                     strokeWidth={1.5}
-                    className="text-black/35"
+                    className="text-black/60"
                   />
                 </div>
 
@@ -309,10 +309,10 @@ function Home() {
                       <BarChart3
                         size={18}
                         strokeWidth={1.5}
-                        className="text-black/45"
+                        className="text-black/60"
                       />
 
-                      <span className="text-xs text-black/40">
+                      <span className="text-xs text-black/60">
                         Market Data
                       </span>
                     </div>
@@ -332,10 +332,10 @@ function Home() {
                       <ScanText
                         size={18}
                         strokeWidth={1.5}
-                        className="text-black/45"
+                        className="text-black/60"
                       />
 
-                      <span className="text-xs text-black/40">
+                      <span className="text-xs text-black/60">
                         Data Extraction
                       </span>
                     </div>
@@ -355,10 +355,10 @@ function Home() {
                       <Database
                         size={18}
                         strokeWidth={1.5}
-                        className="text-black/45"
+                        className="text-black/60"
                       />
 
-                      <span className="text-xs text-black/40">
+                      <span className="text-xs text-black/60">
                         Data Processing
                       </span>
                     </div>
@@ -378,10 +378,10 @@ function Home() {
                       <Brain
                         size={18}
                         strokeWidth={1.5}
-                        className="text-black/45"
+                        className="text-black/60"
                       />
 
-                      <span className="text-xs text-black/40">
+                      <span className="text-xs text-black/60">
                         Data Analysis
                       </span>
                     </div>
@@ -402,10 +402,10 @@ function Home() {
                     <FileText
                       size={18}
                       strokeWidth={1.5}
-                      className="text-black/35"
+                      className="text-black/60"
                     />
 
-                    <span className="text-xs text-black/40">
+                    <span className="text-xs text-black/60">
                       Structured analysis workflow
                     </span>
                   </div>
@@ -426,7 +426,7 @@ function Home() {
               <div className="flex items-center gap-3">
                 <span className="h-px w-8 bg-black" />
 
-                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                   Our Approach
                 </span>
               </div>
@@ -440,7 +440,7 @@ function Home() {
               <div className="space-y-0">
                 {/* Step 1 */}
                 <div className="grid grid-cols-[52px_1fr] gap-6 border-t border-black/10 py-8">
-                  <span className="text-xs font-medium tracking-[0.18em] text-black/35">
+                  <span className="text-xs font-medium tracking-[0.18em] text-black/60">
                     01
                   </span>
 
@@ -449,7 +449,7 @@ function Home() {
                       Understand
                     </h3>
 
-                    <p className="mt-3 max-w-xl text-sm leading-6 text-black/55">
+                    <p className="mt-3 max-w-xl text-sm leading-6 text-black/65">
                       We first understand the problem, available information
                       and the outcome the system needs to support.
                     </p>
@@ -458,7 +458,7 @@ function Home() {
 
                 {/* Step 2 */}
                 <div className="grid grid-cols-[52px_1fr] gap-6 border-t border-black/10 py-8">
-                  <span className="text-xs font-medium tracking-[0.18em] text-black/35">
+                  <span className="text-xs font-medium tracking-[0.18em] text-black/60">
                     02
                   </span>
 
@@ -467,7 +467,7 @@ function Home() {
                       Structure
                     </h3>
 
-                    <p className="mt-3 max-w-xl text-sm leading-6 text-black/55">
+                    <p className="mt-3 max-w-xl text-sm leading-6 text-black/65">
                       Information is organized into reliable data flows that
                       can be processed and reused.
                     </p>
@@ -476,7 +476,7 @@ function Home() {
 
                 {/* Step 3 */}
                 <div className="grid grid-cols-[52px_1fr] gap-6 border-t border-black/10 py-8">
-                  <span className="text-xs font-medium tracking-[0.18em] text-black/35">
+                  <span className="text-xs font-medium tracking-[0.18em] text-black/60">
                     03
                   </span>
 
@@ -485,7 +485,7 @@ function Home() {
                       Analyze
                     </h3>
 
-                    <p className="mt-3 max-w-xl text-sm leading-6 text-black/55">
+                    <p className="mt-3 max-w-xl text-sm leading-6 text-black/65">
                       Analytical methods are applied to identify useful
                       patterns, relationships and relevant information.
                     </p>
@@ -494,7 +494,7 @@ function Home() {
 
                 {/* Step 4 */}
                 <div className="grid grid-cols-[52px_1fr] gap-6 border-y border-black/10 py-8">
-                  <span className="text-xs font-medium tracking-[0.18em] text-black/35">
+                  <span className="text-xs font-medium tracking-[0.18em] text-black/60">
                     04
                   </span>
 
@@ -503,7 +503,7 @@ function Home() {
                       Deliver
                     </h3>
 
-                    <p className="mt-3 max-w-xl text-sm leading-6 text-black/55">
+                    <p className="mt-3 max-w-xl text-sm leading-6 text-black/65">
                       The resulting information is presented through practical
                       outputs designed for easier review and decision support.
                     </p>
@@ -523,7 +523,7 @@ function Home() {
           <div className="border-t border-black/10 pt-12">
             <div className="grid gap-10 lg:grid-cols-12 lg:items-end">
               <div className="lg:col-span-8">
-                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/40">
+                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                   Blue Scouts Group
                 </span>
 
@@ -531,7 +531,7 @@ function Home() {
                   Turning data and technology into useful solutions.
                 </h2>
 
-                <p className="mt-6 max-w-2xl text-base leading-7 text-black/50">
+                <p className="mt-6 max-w-2xl text-base leading-7 text-black/65">
                   Whether the challenge involves data processing, extraction,
                   analysis or software development, we focus on building
                   systems that solve practical problems.
@@ -556,99 +556,6 @@ function Home() {
         </div>
       </section>
 
-      {/* =========================================================
-          FOOTER
-      ========================================================= */}
-      <footer className="border-t border-black/10 bg-black text-white">
-        <div className="mx-auto max-w-7xl px-6 py-12 lg:px-8">
-          <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-12">
-            <div className="lg:col-span-6">
-              <div className="flex items-center gap-3">
-                <img
-                  src="/favicon.svg"
-                  alt="Blue Scouts Group"
-                  className="h-8 w-8 object-contain"
-                />
-
-                <span className="text-sm font-medium">
-                  Blue Scouts Group
-                </span>
-              </div>
-
-              <p className="mt-5 max-w-md text-sm leading-6 text-white/45">
-                Building practical solutions from complex data through
-                technology, analysis and structured decision support.
-              </p>
-            </div>
-
-            <div className="lg:col-span-2">
-              <span className="text-xs uppercase tracking-[0.18em] text-white/30">
-                Company
-              </span>
-
-              <div className="mt-5 flex flex-col gap-3 text-sm text-white/55">
-                <Link
-                  to="/about"
-                  className="transition-colors hover:text-white"
-                >
-                  About
-                </Link>
-
-                <Link
-                  to="/solutions"
-                  className="transition-colors hover:text-white"
-                >
-                  Solutions
-                </Link>
-
-                <Link
-                  to="/insights"
-                  className="transition-colors hover:text-white"
-                >
-                  Insights
-                </Link>
-              </div>
-            </div>
-
-            <div className="lg:col-span-2">
-              <span className="text-xs uppercase tracking-[0.18em] text-white/30">
-                Product
-              </span>
-
-              <div className="mt-5 flex flex-col gap-3 text-sm text-white/55">
-                <Link
-                  to="/stock-analysis"
-                  className="transition-colors hover:text-white"
-                >
-                  Stock Analysis
-                </Link>
-              </div>
-            </div>
-
-            <div className="lg:col-span-2">
-              <span className="text-xs uppercase tracking-[0.18em] text-white/30">
-                Contact
-              </span>
-
-              <div className="mt-5 flex flex-col gap-3 text-sm text-white/55">
-                <Link
-                  to="/contact"
-                  className="transition-colors hover:text-white"
-                >
-                  Get in touch
-                </Link>
-              </div>
-            </div>
-          </div>
-
-          <div className="mt-12 border-t border-white/10 pt-6">
-            <p className="text-xs text-white/30">
-              © {new Date().getFullYear()} Blue Scouts Group. All rights
-              reserved.
-            </p>
-          </div>
-        </div>
-      </footer>
     </main>
   );
 }

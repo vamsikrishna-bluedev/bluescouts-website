@@ -24,7 +24,7 @@ function StockAnalysis() {
               <div className="flex items-center gap-3">
                 <span className="h-px w-8 bg-black" />
 
-                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                   Blue Scouts Group
                 </span>
               </div>
@@ -38,7 +38,7 @@ function StockAnalysis() {
 
             {/* Hero Description */}
             <div className="lg:col-span-4">
-              <p className="max-w-md text-base leading-7 text-black/55 sm:text-lg sm:leading-8">
+              <p className="max-w-md text-base leading-7 text-black/65 sm:text-lg sm:leading-8">
                 Stock Analysis brings together market data, extracted
                 information and analytical processing to create a clearer,
                 structured view of a stock.
@@ -66,11 +66,11 @@ function StockAnalysis() {
               {/* Overview */}
               <div className="border-b border-black/10 p-7 sm:p-10 lg:col-span-8 lg:border-b-0 lg:border-r">
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-medium uppercase tracking-[0.18em] text-black/35">
+                  <span className="text-xs font-medium uppercase tracking-[0.18em] text-black/60">
                     Analysis Overview
                   </span>
 
-                  <span className="flex items-center gap-2 text-xs text-black/40">
+                  <span className="flex items-center gap-2 text-xs text-black/60">
                     <span className="h-1.5 w-1.5 rounded-full bg-black/50" />
                     Structured analysis
                   </span>
@@ -79,7 +79,7 @@ function StockAnalysis() {
                 <div className="mt-10 grid gap-3 sm:grid-cols-3">
                   {/* Market Data */}
                   <div className="border border-black/10 bg-white p-5">
-                    <span className="text-xs text-black/35">
+                    <span className="text-xs text-black/60">
                       Market Data
                     </span>
 
@@ -94,7 +94,7 @@ function StockAnalysis() {
 
                   {/* Data Extraction */}
                   <div className="border border-black/10 bg-white p-5">
-                    <span className="text-xs text-black/35">
+                    <span className="text-xs text-black/60">
                       Data Extraction
                     </span>
 
@@ -109,7 +109,7 @@ function StockAnalysis() {
 
                   {/* Data Analysis */}
                   <div className="border border-black/10 bg-white p-5">
-                    <span className="text-xs text-black/35">
+                    <span className="text-xs text-black/60">
                       Data Analysis
                     </span>
 
@@ -140,14 +140,14 @@ function StockAnalysis() {
                 <div className="relative flex h-full items-center justify-center p-8">
                   <div className="w-full max-w-xs border border-white/15 p-5">
                     <div className="flex items-center justify-between">
-                      <span className="text-xs uppercase tracking-[0.18em] text-white/35">
+                      <span className="text-xs uppercase tracking-[0.18em] text-white/60">
                         Stock Overview
                       </span>
 
                       <TrendingUp
                         size={18}
                         strokeWidth={1.5}
-                        className="text-white/50"
+                        className="text-white/70"
                       />
                     </div>
 
@@ -163,7 +163,7 @@ function StockAnalysis() {
                     </div>
 
                     <div className="mt-6 flex items-center justify-between border-t border-white/10 pt-4">
-                      <span className="text-xs text-white/35">
+                      <span className="text-xs text-white/60">
                         Analysis
                       </span>
 
@@ -189,7 +189,7 @@ function StockAnalysis() {
               <div className="flex items-center gap-3">
                 <span className="h-px w-8 bg-black" />
 
-                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                   The Problem
                 </span>
               </div>
@@ -206,7 +206,7 @@ function StockAnalysis() {
                 sources.
               </p>
 
-              <p className="mt-7 max-w-2xl text-base leading-7 text-black/50">
+              <p className="mt-7 max-w-2xl text-base leading-7 text-black/65">
                 Stock Analysis is designed to organize these inputs into a
                 common analytical workflow, making it easier to process the
                 available information and examine a stock in context.
@@ -225,7 +225,7 @@ function StockAnalysis() {
             <div className="flex items-center gap-3">
               <span className="h-px w-8 bg-black" />
 
-              <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+              <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                 Data & Analysis
               </span>
             </div>
@@ -240,7 +240,7 @@ function StockAnalysis() {
             <div className="bg-white p-8 lg:p-10">
               <BarChart3 size={26} strokeWidth={1.5} />
 
-              <span className="mt-14 block text-xs tracking-[0.18em] text-black/35">
+              <span className="mt-14 block text-xs tracking-[0.18em] text-black/60">
                 01
               </span>
 
@@ -248,7 +248,7 @@ function StockAnalysis() {
                 Market Data
               </h3>
 
-              <p className="mt-3 text-sm leading-6 text-black/55">
+              <p className="mt-3 text-sm leading-6 text-black/65">
                 Relevant stock information and historical market data used for
                 analysis.
               </p>
@@ -258,7 +258,7 @@ function StockAnalysis() {
             <div className="bg-white p-8 lg:p-10">
               <FileText size={26} strokeWidth={1.5} />
 
-              <span className="mt-14 block text-xs tracking-[0.18em] text-black/35">
+              <span className="mt-14 block text-xs tracking-[0.18em] text-black/60">
                 02
               </span>
 
@@ -266,7 +266,7 @@ function StockAnalysis() {
                 Data Extraction
               </h3>
 
-              <p className="mt-3 text-sm leading-6 text-black/55">
+              <p className="mt-3 text-sm leading-6 text-black/65">
                 Information from uploaded documents and source material can be
                 extracted and prepared for further processing.
               </p>
@@ -276,7 +276,7 @@ function StockAnalysis() {
             <div className="bg-white p-8 lg:p-10">
               <Database size={26} strokeWidth={1.5} />
 
-              <span className="mt-14 block text-xs tracking-[0.18em] text-black/35">
+              <span className="mt-14 block text-xs tracking-[0.18em] text-black/60">
                 03
               </span>
 
@@ -284,7 +284,7 @@ function StockAnalysis() {
                 Data Processing
               </h3>
 
-              <p className="mt-3 text-sm leading-6 text-black/55">
+              <p className="mt-3 text-sm leading-6 text-black/65">
                 Collected information is organized and processed into a form
                 that can be analyzed consistently.
               </p>
@@ -294,7 +294,7 @@ function StockAnalysis() {
             <div className="bg-white p-8 lg:p-10">
               <Brain size={26} strokeWidth={1.5} />
 
-              <span className="mt-14 block text-xs tracking-[0.18em] text-black/35">
+              <span className="mt-14 block text-xs tracking-[0.18em] text-black/60">
                 04
               </span>
 
@@ -302,7 +302,7 @@ function StockAnalysis() {
                 Data Analysis
               </h3>
 
-              <p className="mt-3 text-sm leading-6 text-black/55">
+              <p className="mt-3 text-sm leading-6 text-black/65">
                 Processed information can be examined to identify patterns,
                 relationships and relevant signals.
               </p>
@@ -312,7 +312,7 @@ function StockAnalysis() {
             <div className="bg-white p-8 lg:p-10">
               <Search size={26} strokeWidth={1.5} />
 
-              <span className="mt-14 block text-xs tracking-[0.18em] text-black/35">
+              <span className="mt-14 block text-xs tracking-[0.18em] text-black/60">
                 05
               </span>
 
@@ -320,7 +320,7 @@ function StockAnalysis() {
                 Decision Support
               </h3>
 
-              <p className="mt-3 text-sm leading-6 text-black/55">
+              <p className="mt-3 text-sm leading-6 text-black/65">
                 Structured analysis helps users review the available
                 information and make more informed assessments.
               </p>
@@ -330,7 +330,7 @@ function StockAnalysis() {
             <div className="bg-white p-8 lg:p-10">
               <FileText size={26} strokeWidth={1.5} />
 
-              <span className="mt-14 block text-xs tracking-[0.18em] text-black/35">
+              <span className="mt-14 block text-xs tracking-[0.18em] text-black/60">
                 06
               </span>
 
@@ -338,7 +338,7 @@ function StockAnalysis() {
                 Analysis Reports
               </h3>
 
-              <p className="mt-3 text-sm leading-6 text-black/55">
+              <p className="mt-3 text-sm leading-6 text-black/65">
                 Relevant findings can be presented through a structured report
                 for easier review and understanding.
               </p>
@@ -357,7 +357,7 @@ function StockAnalysis() {
               <div className="flex items-center gap-3">
                 <span className="h-px w-8 bg-black" />
 
-                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                   Analysis Workflow
                 </span>
               </div>
@@ -366,7 +366,7 @@ function StockAnalysis() {
                 From data to decision support.
               </h2>
 
-              <p className="mt-6 max-w-md text-base leading-7 text-black/50">
+              <p className="mt-6 max-w-md text-base leading-7 text-black/65">
                 The workflow is designed to move information through clear
                 stages of extraction, processing and analysis.
               </p>
@@ -376,7 +376,7 @@ function StockAnalysis() {
               <div>
                 {/* 01 */}
                 <div className="grid grid-cols-[52px_1fr] gap-6 border-t border-black/10 py-8">
-                  <span className="text-xs font-medium tracking-[0.18em] text-black/35">
+                  <span className="text-xs font-medium tracking-[0.18em] text-black/60">
                     01
                   </span>
 
@@ -385,7 +385,7 @@ function StockAnalysis() {
                       Collect
                     </h3>
 
-                    <p className="mt-3 max-w-xl text-sm leading-6 text-black/55">
+                    <p className="mt-3 max-w-xl text-sm leading-6 text-black/65">
                       Bring together the market data and source information
                       required for analysis.
                     </p>
@@ -394,7 +394,7 @@ function StockAnalysis() {
 
                 {/* 02 */}
                 <div className="grid grid-cols-[52px_1fr] gap-6 border-t border-black/10 py-8">
-                  <span className="text-xs font-medium tracking-[0.18em] text-black/35">
+                  <span className="text-xs font-medium tracking-[0.18em] text-black/60">
                     02
                   </span>
 
@@ -403,7 +403,7 @@ function StockAnalysis() {
                       Extract
                     </h3>
 
-                    <p className="mt-3 max-w-xl text-sm leading-6 text-black/55">
+                    <p className="mt-3 max-w-xl text-sm leading-6 text-black/65">
                       Extract useful information from supported documents and
                       source material.
                     </p>
@@ -412,7 +412,7 @@ function StockAnalysis() {
 
                 {/* 03 */}
                 <div className="grid grid-cols-[52px_1fr] gap-6 border-t border-black/10 py-8">
-                  <span className="text-xs font-medium tracking-[0.18em] text-black/35">
+                  <span className="text-xs font-medium tracking-[0.18em] text-black/60">
                     03
                   </span>
 
@@ -421,7 +421,7 @@ function StockAnalysis() {
                       Process
                     </h3>
 
-                    <p className="mt-3 max-w-xl text-sm leading-6 text-black/55">
+                    <p className="mt-3 max-w-xl text-sm leading-6 text-black/65">
                       Organize and prepare the collected information for
                       consistent analysis.
                     </p>
@@ -430,7 +430,7 @@ function StockAnalysis() {
 
                 {/* 04 */}
                 <div className="grid grid-cols-[52px_1fr] gap-6 border-t border-black/10 py-8">
-                  <span className="text-xs font-medium tracking-[0.18em] text-black/35">
+                  <span className="text-xs font-medium tracking-[0.18em] text-black/60">
                     04
                   </span>
 
@@ -439,7 +439,7 @@ function StockAnalysis() {
                       Analyze
                     </h3>
 
-                    <p className="mt-3 max-w-xl text-sm leading-6 text-black/55">
+                    <p className="mt-3 max-w-xl text-sm leading-6 text-black/65">
                       Examine the available information to identify relevant
                       patterns, relationships and signals.
                     </p>
@@ -448,7 +448,7 @@ function StockAnalysis() {
 
                 {/* 05 */}
                 <div className="grid grid-cols-[52px_1fr] gap-6 border-y border-black/10 py-8">
-                  <span className="text-xs font-medium tracking-[0.18em] text-black/35">
+                  <span className="text-xs font-medium tracking-[0.18em] text-black/60">
                     05
                   </span>
 
@@ -457,7 +457,7 @@ function StockAnalysis() {
                       Support
                     </h3>
 
-                    <p className="mt-3 max-w-xl text-sm leading-6 text-black/55">
+                    <p className="mt-3 max-w-xl text-sm leading-6 text-black/65">
                       Present the resulting analysis in a structured form that
                       supports review and decision-making.
                     </p>
@@ -479,7 +479,7 @@ function StockAnalysis() {
               <div className="flex items-center gap-3">
                 <span className="h-px w-8 bg-white" />
 
-                <span className="text-xs font-medium uppercase tracking-[0.22em] text-white/40">
+                <span className="text-xs font-medium uppercase tracking-[0.22em] text-white/60">
                   Decision Support
                 </span>
               </div>
@@ -488,7 +488,7 @@ function StockAnalysis() {
                 A clearer view of the information surrounding a stock.
               </h2>
 
-              <p className="mt-6 max-w-xl text-base leading-7 text-white/50">
+              <p className="mt-6 max-w-xl text-base leading-7 text-white/70">
                 Stock Analysis organizes available information into a
                 structured view so users can examine the context behind the
                 data.
@@ -499,7 +499,7 @@ function StockAnalysis() {
               <div className="border border-white/15 p-6">
                 <div className="flex items-center justify-between border-b border-white/10 pb-5">
                   <div>
-                    <span className="text-xs uppercase tracking-[0.18em] text-white/35">
+                    <span className="text-xs uppercase tracking-[0.18em] text-white/60">
                       Analysis
                     </span>
 
@@ -511,7 +511,7 @@ function StockAnalysis() {
                   <Sparkles
                     size={20}
                     strokeWidth={1.5}
-                    className="text-white/45"
+                    className="text-white/60"
                   />
                 </div>
 
@@ -519,7 +519,7 @@ function StockAnalysis() {
                   {/* Market Data */}
                   <div>
                     <div className="flex justify-between text-xs">
-                      <span className="text-white/40">
+                      <span className="text-white/60">
                         Market data
                       </span>
 
@@ -536,7 +536,7 @@ function StockAnalysis() {
                   {/* Extracted Data */}
                   <div>
                     <div className="flex justify-between text-xs">
-                      <span className="text-white/40">
+                      <span className="text-white/60">
                         Extracted data
                       </span>
 
@@ -553,7 +553,7 @@ function StockAnalysis() {
                   {/* Analysis */}
                   <div>
                     <div className="flex justify-between text-xs">
-                      <span className="text-white/40">
+                      <span className="text-white/60">
                         Data analysis
                       </span>
 
@@ -583,7 +583,7 @@ function StockAnalysis() {
               <div className="flex items-center gap-3">
                 <span className="h-px w-8 bg-black" />
 
-                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                   Analysis Report
                 </span>
               </div>
@@ -599,7 +599,7 @@ function StockAnalysis() {
                 <div className="border-b border-black/10 p-6 sm:p-8">
                   <div className="flex items-center justify-between">
                     <div>
-                      <span className="text-xs uppercase tracking-[0.18em] text-black/35">
+                      <span className="text-xs uppercase tracking-[0.18em] text-black/60">
                         Stock Analysis Report
                       </span>
 
@@ -611,7 +611,7 @@ function StockAnalysis() {
                     <FileText
                       size={22}
                       strokeWidth={1.5}
-                      className="text-black/35"
+                      className="text-black/60"
                     />
                   </div>
                 </div>
@@ -619,7 +619,7 @@ function StockAnalysis() {
                 {/* Report Sections */}
                 <div className="grid sm:grid-cols-2">
                   <div className="border-b border-black/10 p-6 sm:border-r sm:p-8">
-                    <span className="text-xs text-black/35">
+                    <span className="text-xs text-black/60">
                       Market data
                     </span>
 
@@ -629,7 +629,7 @@ function StockAnalysis() {
                   </div>
 
                   <div className="border-b border-black/10 p-6 sm:p-8">
-                    <span className="text-xs text-black/35">
+                    <span className="text-xs text-black/60">
                       Data processing
                     </span>
 
@@ -639,7 +639,7 @@ function StockAnalysis() {
                   </div>
 
                   <div className="border-b border-black/10 p-6 sm:border-r sm:p-8">
-                    <span className="text-xs text-black/35">
+                    <span className="text-xs text-black/60">
                       Extracted information
                     </span>
 
@@ -649,7 +649,7 @@ function StockAnalysis() {
                   </div>
 
                   <div className="border-b border-black/10 p-6 sm:p-8">
-                    <span className="text-xs text-black/35">
+                    <span className="text-xs text-black/60">
                       Analysis
                     </span>
 
@@ -666,10 +666,10 @@ function StockAnalysis() {
                     <Brain
                       size={20}
                       strokeWidth={1.5}
-                      className="mt-0.5 shrink-0 text-black/40"
+                      className="mt-0.5 shrink-0 text-black/60"
                     />
 
-                    <p className="text-sm leading-6 text-black/55">
+                    <p className="text-sm leading-6 text-black/65">
                       The report is designed to organize available information
                       and analysis. It does not guarantee future market
                       outcomes or constitute financial advice.
@@ -689,7 +689,7 @@ function StockAnalysis() {
         <div className="mx-auto max-w-7xl px-6 py-24 lg:px-8 lg:py-32">
           <div className="flex flex-col gap-8 border-t border-black/10 pt-12 sm:flex-row sm:items-end sm:justify-between">
             <div>
-              <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/40">
+              <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                 Explore Blue Scouts Group
               </span>
 

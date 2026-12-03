@@ -1,7 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#000000"></rect>
-
-  <text x="32" y="43" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#ffffff">
-    BS
-  </text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+ <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f5bea"/><stop offset="1" stop-color="#13254d"/></linearGradient></defs>
+ <path d="M15 31 L17.5 15 Q18 12 21 12 H25 Q28 12 28.5 15 L31 31 Z" fill="url(#g)"/>
+ <path d="M49 31 L51.5 15 Q52 12 55 12 H59 Q62 12 62.5 15 L65 31 Z" fill="url(#g)"/>
+ <rect x="34" y="37" width="12" height="9" rx="3" fill="#13254d"/>
+ <circle cx="23" cy="49" r="15.5" fill="none" stroke="url(#g)" stroke-width="7"/>
+ <circle cx="57" cy="49" r="15.5" fill="none" stroke="url(#g)" stroke-width="7"/>
+ <path d="M23 40 L25 47 L32 49 L25 51 L23 58 L21 51 L14 49 L21 47 Z" fill="#9CC8FF"/>
+ <polyline points="48,56 53.5,50.5 57.5,53.5 63,46.5" fill="none" stroke="#2f5bea" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+ <polygon points="66.5,42.5 58.5,44.5 65,50.5" fill="#2f5bea"/>
 </svg>

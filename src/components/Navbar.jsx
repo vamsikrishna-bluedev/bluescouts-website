@@ -35,9 +35,9 @@ function Navbar() {
           aria-label="Blue Scouts Group Home"
         >
           <img
-            src="/favicon.svg"
-            alt="Blue Scouts Group"
-            className="h-9 w-9 object-contain"
+            src="/logo-mark.svg"
+            alt=""
+            className="h-10 w-10 object-contain"
           />
 
           <span className="text-lg font-semibold tracking-tight">
@@ -56,7 +56,7 @@ function Navbar() {
                   `text-sm transition-colors ${
                     isActive
                       ? "font-medium text-black"
-                      : "text-black/55 hover:text-black"
+                      : "text-black/65 hover:text-black"
                   }`
                 }
               >

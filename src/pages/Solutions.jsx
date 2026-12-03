@@ -22,7 +22,7 @@ function Solutions() {
               <div className="flex items-center gap-3">
                 <span className="h-px w-8 bg-black" />
 
-                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                   Solutions
                 </span>
               </div>
@@ -37,7 +37,7 @@ function Solutions() {
             </div>
 
             <div className="lg:col-span-4">
-              <p className="max-w-md text-base leading-7 text-black/55 sm:text-lg sm:leading-8">
+              <p className="max-w-md text-base leading-7 text-black/65 sm:text-lg sm:leading-8">
                 We combine data, technology and analysis to build systems that
                 turn complex information into useful outputs.
               </p>
@@ -67,7 +67,7 @@ function Solutions() {
             <div className="flex items-center gap-3">
               <span className="h-px w-8 bg-black" />
 
-              <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+              <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                 Core Capabilities
               </span>
             </div>
@@ -76,7 +76,7 @@ function Solutions() {
               From raw information to meaningful analysis.
             </h2>
 
-            <p className="mt-6 max-w-2xl text-base leading-7 text-black/50">
+            <p className="mt-6 max-w-2xl text-base leading-7 text-black/65">
               Our solutions focus on the stages required to transform
               information into structured, usable outputs.
             </p>
@@ -87,7 +87,7 @@ function Solutions() {
             <div className="bg-white p-8 lg:p-10">
               <Database size={28} strokeWidth={1.5} />
 
-              <span className="mt-16 block text-xs tracking-[0.18em] text-black/35">
+              <span className="mt-16 block text-xs tracking-[0.18em] text-black/60">
                 01
               </span>
 
@@ -95,7 +95,7 @@ function Solutions() {
                 Data Processing
               </h3>
 
-              <p className="mt-4 max-w-md text-sm leading-6 text-black/55">
+              <p className="mt-4 max-w-md text-sm leading-6 text-black/65">
                 Build structured data flows that clean, organize and prepare
                 information for downstream use.
               </p>
@@ -105,7 +105,7 @@ function Solutions() {
             <div className="bg-white p-8 lg:p-10">
               <FileSearch size={28} strokeWidth={1.5} />
 
-              <span className="mt-16 block text-xs tracking-[0.18em] text-black/35">
+              <span className="mt-16 block text-xs tracking-[0.18em] text-black/60">
                 02
               </span>
 
@@ -113,7 +113,7 @@ function Solutions() {
                 Data Extraction
               </h3>
 
-              <p className="mt-4 max-w-md text-sm leading-6 text-black/55">
+              <p className="mt-4 max-w-md text-sm leading-6 text-black/65">
                 Extract relevant information from documents, images and other
                 supported sources so it can be processed and analyzed.
               </p>
@@ -123,7 +123,7 @@ function Solutions() {
             <div className="bg-white p-8 lg:p-10">
               <BarChart3 size={28} strokeWidth={1.5} />
 
-              <span className="mt-16 block text-xs tracking-[0.18em] text-black/35">
+              <span className="mt-16 block text-xs tracking-[0.18em] text-black/60">
                 03
               </span>
 
@@ -131,7 +131,7 @@ function Solutions() {
                 Data Analysis
               </h3>
 
-              <p className="mt-4 max-w-md text-sm leading-6 text-black/55">
+              <p className="mt-4 max-w-md text-sm leading-6 text-black/65">
                 Apply analytical methods to structured information to identify
                 patterns, relationships and relevant signals.
               </p>
@@ -141,7 +141,7 @@ function Solutions() {
             <div className="bg-white p-8 lg:p-10">
               <Brain size={28} strokeWidth={1.5} />
 
-              <span className="mt-16 block text-xs tracking-[0.18em] text-black/35">
+              <span className="mt-16 block text-xs tracking-[0.18em] text-black/60">
                 04
               </span>
 
@@ -149,7 +149,7 @@ function Solutions() {
                 Decision Support
               </h3>
 
-              <p className="mt-4 max-w-md text-sm leading-6 text-black/55">
+              <p className="mt-4 max-w-md text-sm leading-6 text-black/65">
                 Turn processed information and analysis into structured
                 outputs that support clearer decisions.
               </p>
@@ -168,7 +168,7 @@ function Solutions() {
               <div className="flex items-center gap-3">
                 <span className="h-px w-8 bg-black" />
 
-                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                   How We Work
                 </span>
               </div>
@@ -177,7 +177,7 @@ function Solutions() {
                 A practical path from problem to solution.
               </h2>
 
-              <p className="mt-6 max-w-md text-base leading-7 text-black/50">
+              <p className="mt-6 max-w-md text-base leading-7 text-black/65">
                 We break complex requirements into clear stages so the
                 resulting system remains understandable, scalable and useful.
               </p>
@@ -186,7 +186,7 @@ function Solutions() {
             <div className="lg:col-span-7 lg:col-start-6">
               {/* Understand */}
               <div className="grid grid-cols-[52px_1fr] gap-6 border-t border-black/10 py-8">
-                <span className="text-xs font-medium tracking-[0.18em] text-black/35">
+                <span className="text-xs font-medium tracking-[0.18em] text-black/60">
                   01
                 </span>
 
@@ -195,7 +195,7 @@ function Solutions() {
                     Understand
                   </h3>
 
-                  <p className="mt-3 max-w-xl text-sm leading-6 text-black/55">
+                  <p className="mt-3 max-w-xl text-sm leading-6 text-black/65">
                     Define the problem, available information, system
                     requirements and desired outcome.
                   </p>
@@ -204,7 +204,7 @@ function Solutions() {
 
               {/* Structure */}
               <div className="grid grid-cols-[52px_1fr] gap-6 border-t border-black/10 py-8">
-                <span className="text-xs font-medium tracking-[0.18em] text-black/35">
+                <span className="text-xs font-medium tracking-[0.18em] text-black/60">
                   02
                 </span>
 
@@ -213,7 +213,7 @@ function Solutions() {
                     Structure
                   </h3>
 
-                  <p className="mt-3 max-w-xl text-sm leading-6 text-black/55">
+                  <p className="mt-3 max-w-xl text-sm leading-6 text-black/65">
                     Design the data flow, processing steps and software
                     components required by the solution.
                   </p>
@@ -222,7 +222,7 @@ function Solutions() {
 
               {/* Build */}
               <div className="grid grid-cols-[52px_1fr] gap-6 border-t border-black/10 py-8">
-                <span className="text-xs font-medium tracking-[0.18em] text-black/35">
+                <span className="text-xs font-medium tracking-[0.18em] text-black/60">
                   03
                 </span>
 
@@ -231,7 +231,7 @@ function Solutions() {
                     Build
                   </h3>
 
-                  <p className="mt-3 max-w-xl text-sm leading-6 text-black/55">
+                  <p className="mt-3 max-w-xl text-sm leading-6 text-black/65">
                     Develop the required data, software and analytical
                     components into a working system.
                   </p>
@@ -240,7 +240,7 @@ function Solutions() {
 
               {/* Analyze */}
               <div className="grid grid-cols-[52px_1fr] gap-6 border-t border-black/10 py-8">
-                <span className="text-xs font-medium tracking-[0.18em] text-black/35">
+                <span className="text-xs font-medium tracking-[0.18em] text-black/60">
                   04
                 </span>
 
@@ -249,7 +249,7 @@ function Solutions() {
                     Analyze
                   </h3>
 
-                  <p className="mt-3 max-w-xl text-sm leading-6 text-black/55">
+                  <p className="mt-3 max-w-xl text-sm leading-6 text-black/65">
                     Connect processed information and context to produce
                     meaningful analysis.
                   </p>
@@ -258,7 +258,7 @@ function Solutions() {
 
               {/* Deliver */}
               <div className="grid grid-cols-[52px_1fr] gap-6 border-y border-black/10 py-8">
-                <span className="text-xs font-medium tracking-[0.18em] text-black/35">
+                <span className="text-xs font-medium tracking-[0.18em] text-black/60">
                   05
                 </span>
 
@@ -267,7 +267,7 @@ function Solutions() {
                     Deliver
                   </h3>
 
-                  <p className="mt-3 max-w-xl text-sm leading-6 text-black/55">
+                  <p className="mt-3 max-w-xl text-sm leading-6 text-black/65">
                     Present the resulting information through a practical
                     interface, report or decision-support workflow.
                   </p>
@@ -289,7 +289,7 @@ function Solutions() {
               <div className="flex items-center gap-3">
                 <span className="h-px w-8 bg-black" />
 
-                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                   Featured Solution
                 </span>
               </div>
@@ -303,7 +303,7 @@ function Solutions() {
                 processing.
               </p>
 
-              <p className="mt-6 max-w-xl text-base leading-7 text-black/50">
+              <p className="mt-6 max-w-xl text-base leading-7 text-black/65">
                 Our Stock Analysis platform is being developed around a
                 structured workflow for collecting market information,
                 extracting useful data, processing it and presenting the
@@ -329,7 +329,7 @@ function Solutions() {
                 <div className="border-b border-white/10 p-6">
                   <div className="flex items-center justify-between">
                     <div>
-                      <span className="text-xs uppercase tracking-[0.18em] text-white/35">
+                      <span className="text-xs uppercase tracking-[0.18em] text-white/60">
                         Stock Analysis
                       </span>
 
@@ -341,7 +341,7 @@ function Solutions() {
                     <Layers3
                       size={21}
                       strokeWidth={1.5}
-                      className="text-white/40"
+                      className="text-white/60"
                     />
                   </div>
                 </div>
@@ -353,12 +353,12 @@ function Solutions() {
                       <BarChart3
                         size={18}
                         strokeWidth={1.5}
-                        className="text-white/50"
+                        className="text-white/70"
                       />
                     </div>
 
                     <div className="flex-1">
-                      <span className="text-xs text-white/35">
+                      <span className="text-xs text-white/60">
                         01
                       </span>
 
@@ -367,7 +367,7 @@ function Solutions() {
                       </p>
                     </div>
 
-                    <span className="text-xs text-white/35">
+                    <span className="text-xs text-white/60">
                       Input
                     </span>
                   </div>
@@ -378,12 +378,12 @@ function Solutions() {
                       <FileSearch
                         size={18}
                         strokeWidth={1.5}
-                        className="text-white/50"
+                        className="text-white/70"
                       />
                     </div>
 
                     <div className="flex-1">
-                      <span className="text-xs text-white/35">
+                      <span className="text-xs text-white/60">
                         02
                       </span>
 
@@ -392,7 +392,7 @@ function Solutions() {
                       </p>
                     </div>
 
-                    <span className="text-xs text-white/35">
+                    <span className="text-xs text-white/60">
                       Process
                     </span>
                   </div>
@@ -403,12 +403,12 @@ function Solutions() {
                       <Database
                         size={18}
                         strokeWidth={1.5}
-                        className="text-white/50"
+                        className="text-white/70"
                       />
                     </div>
 
                     <div className="flex-1">
-                      <span className="text-xs text-white/35">
+                      <span className="text-xs text-white/60">
                         03
                       </span>
 
@@ -417,7 +417,7 @@ function Solutions() {
                       </p>
                     </div>
 
-                    <span className="text-xs text-white/35">
+                    <span className="text-xs text-white/60">
                       Process
                     </span>
                   </div>
@@ -428,12 +428,12 @@ function Solutions() {
                       <Brain
                         size={18}
                         strokeWidth={1.5}
-                        className="text-white/50"
+                        className="text-white/70"
                       />
                     </div>
 
                     <div className="flex-1">
-                      <span className="text-xs text-white/35">
+                      <span className="text-xs text-white/60">
                         04
                       </span>
 
@@ -442,7 +442,7 @@ function Solutions() {
                       </p>
                     </div>
 
-                    <span className="text-xs text-white/35">
+                    <span className="text-xs text-white/60">
                       Output
                     </span>
                   </div>
@@ -452,7 +452,7 @@ function Solutions() {
                   <div className="flex items-center gap-3">
                     <div className="h-1.5 w-1.5 rounded-full bg-white/50" />
 
-                    <span className="text-xs text-white/40">
+                    <span className="text-xs text-white/60">
                       Structured decision support
                     </span>
                   </div>
@@ -473,7 +473,7 @@ function Solutions() {
               <div className="flex items-center gap-3">
                 <span className="h-px w-8 bg-black" />
 
-                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                   Our Focus
                 </span>
               </div>
@@ -495,7 +495,7 @@ function Solutions() {
                     Reliable Data
                   </h3>
 
-                  <p className="mt-3 text-sm leading-6 text-black/55">
+                  <p className="mt-3 text-sm leading-6 text-black/65">
                     Build data flows that are structured, understandable and
                     ready for practical use.
                   </p>
@@ -511,7 +511,7 @@ function Solutions() {
                     Meaningful Analysis
                   </h3>
 
-                  <p className="mt-3 text-sm leading-6 text-black/55">
+                  <p className="mt-3 text-sm leading-6 text-black/65">
                     Apply analytical methods to help transform information
                     into useful conclusions.
                   </p>
@@ -527,7 +527,7 @@ function Solutions() {
                     Scalable Systems
                   </h3>
 
-                  <p className="mt-3 text-sm leading-6 text-black/55">
+                  <p className="mt-3 text-sm leading-6 text-black/65">
                     Design solutions that can evolve as requirements, data and
                     workflows grow.
                   </p>
@@ -543,7 +543,7 @@ function Solutions() {
                     Practical Outputs
                   </h3>
 
-                  <p className="mt-3 text-sm leading-6 text-black/55">
+                  <p className="mt-3 text-sm leading-6 text-black/65">
                     Focus on interfaces, reports and workflows that people can
                     actually use.
                   </p>
@@ -562,7 +562,7 @@ function Solutions() {
           <div className="border-t border-black/10 pt-12">
             <div className="grid gap-10 lg:grid-cols-12 lg:items-end">
               <div className="lg:col-span-8">
-                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/40">
+                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                   Start a Conversation
                 </span>
 
@@ -570,7 +570,7 @@ function Solutions() {
                   Have a problem worth turning into a practical solution?
                 </h2>
 
-                <p className="mt-6 max-w-2xl text-base leading-7 text-black/50">
+                <p className="mt-6 max-w-2xl text-base leading-7 text-black/65">
                   Tell us about the challenge. We can explore the data,
                   technology and system requirements needed to solve it.
                 </p>

@@ -53,7 +53,7 @@ function Insights() {
               <div className="flex items-center gap-3">
                 <span className="h-px w-8 bg-black" />
 
-                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                   Blue Scouts Insights
                 </span>
               </div>
@@ -68,7 +68,7 @@ function Insights() {
             </div>
 
             <div className="lg:col-span-4">
-              <p className="max-w-md text-base leading-7 text-black/55 sm:text-lg sm:leading-8">
+              <p className="max-w-md text-base leading-7 text-black/65 sm:text-lg sm:leading-8">
                 Ideas, research and analytical perspectives from Blue Scouts
                 Group on data systems, technology and the problems they can
                 help solve.
@@ -88,7 +88,7 @@ function Insights() {
               <div className="flex items-center gap-3">
                 <span className="h-px w-8 bg-black" />
 
-                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                   Perspective
                 </span>
               </div>
@@ -106,7 +106,7 @@ function Insights() {
                 problems.
               </p>
 
-              <p className="mt-6 max-w-2xl text-base leading-7 text-black/50">
+              <p className="mt-6 max-w-2xl text-base leading-7 text-black/65">
                 Insights may cover technical concepts, analytical workflows,
                 market data and broader ideas around building practical
                 systems.
@@ -125,7 +125,7 @@ function Insights() {
             <div className="flex items-center gap-3">
               <span className="h-px w-8 bg-black" />
 
-              <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+              <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                 Areas We Explore
               </span>
             </div>
@@ -134,7 +134,7 @@ function Insights() {
               Research grounded in real systems.
             </h2>
 
-            <p className="mt-6 max-w-2xl text-base leading-7 text-black/50">
+            <p className="mt-6 max-w-2xl text-base leading-7 text-black/65">
               Our areas of interest connect technical research with practical
               applications.
             </p>
@@ -156,7 +156,7 @@ function Insights() {
                       className="text-black/60"
                     />
 
-                    <span className="text-xs tracking-[0.18em] text-black/35">
+                    <span className="text-xs tracking-[0.18em] text-black/60">
                       {area.number}
                     </span>
                   </div>
@@ -165,11 +165,11 @@ function Insights() {
                     {area.title}
                   </h3>
 
-                  <p className="mt-4 max-w-md text-sm leading-6 text-black/55">
+                  <p className="mt-4 max-w-md text-sm leading-6 text-black/65">
                     {area.description}
                   </p>
 
-                  <div className="mt-8 flex items-center gap-2 text-xs text-black/35">
+                  <div className="mt-8 flex items-center gap-2 text-xs text-black/60">
                     <span className="h-px w-5 bg-black/30" />
                     Research area
                   </div>
@@ -192,7 +192,7 @@ function Insights() {
                 <div className="border-b border-white/10 p-6">
                   <div className="flex items-center justify-between">
                     <div>
-                      <span className="text-xs uppercase tracking-[0.18em] text-white/35">
+                      <span className="text-xs uppercase tracking-[0.18em] text-white/60">
                         Analysis Perspective
                       </span>
 
@@ -204,7 +204,7 @@ function Insights() {
                     <Brain
                       size={21}
                       strokeWidth={1.5}
-                      className="text-white/40"
+                      className="text-white/60"
                     />
                   </div>
                 </div>
@@ -213,7 +213,7 @@ function Insights() {
                   <div className="grid gap-3 sm:grid-cols-3">
                     {/* Markets */}
                     <div className="border border-white/10 p-5">
-                      <span className="text-xs text-white/35">
+                      <span className="text-xs text-white/60">
                         01
                       </span>
 
@@ -235,7 +235,7 @@ function Insights() {
 
                     {/* Information */}
                     <div className="border border-white/10 p-5">
-                      <span className="text-xs text-white/35">
+                      <span className="text-xs text-white/60">
                         02
                       </span>
 
@@ -253,7 +253,7 @@ function Insights() {
 
                     {/* Analysis */}
                     <div className="border border-white/10 p-5">
-                      <span className="text-xs text-white/35">
+                      <span className="text-xs text-white/60">
                         03
                       </span>
 
@@ -271,11 +271,11 @@ function Insights() {
 
                   <div className="mt-6 border-t border-white/10 pt-5">
                     <div className="flex items-center justify-between">
-                      <span className="text-xs text-white/35">
+                      <span className="text-xs text-white/60">
                         Research framework
                       </span>
 
-                      <span className="text-xs text-white/50">
+                      <span className="text-xs text-white/70">
                         Data → Analysis → Output
                       </span>
                     </div>
@@ -289,7 +289,7 @@ function Insights() {
               <div className="flex items-center gap-3">
                 <span className="h-px w-8 bg-black" />
 
-                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                   Our Perspective
                 </span>
               </div>
@@ -298,7 +298,7 @@ function Insights() {
                 Connecting technical ideas to practical applications.
               </h2>
 
-              <p className="mt-6 text-base leading-7 text-black/55">
+              <p className="mt-6 text-base leading-7 text-black/65">
                 We are interested in the space between raw information and
                 useful outcomes—where data engineering, software and analysis
                 come together.
@@ -330,7 +330,7 @@ function Insights() {
               <div className="flex items-center gap-3">
                 <span className="h-px w-8 bg-black" />
 
-                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                   Research
                 </span>
               </div>
@@ -346,7 +346,7 @@ function Insights() {
                 intelligence, analytical workflows and software architectures.
               </p>
 
-              <p className="mt-7 max-w-2xl text-base leading-7 text-black/50">
+              <p className="mt-7 max-w-2xl text-base leading-7 text-black/65">
                 We use research to understand new approaches, evaluate their
                 practical value and identify where they can contribute to
                 useful products and systems.
@@ -354,31 +354,31 @@ function Insights() {
 
               <div className="mt-10 grid gap-8 sm:grid-cols-3">
                 <div className="border-t border-black/10 pt-5">
-                  <span className="text-xs uppercase tracking-[0.18em] text-black/35">
+                  <span className="text-xs uppercase tracking-[0.18em] text-black/60">
                     Data
                   </span>
 
-                  <p className="mt-3 text-sm leading-6 text-black/55">
+                  <p className="mt-3 text-sm leading-6 text-black/65">
                     Pipelines, processing and structured information.
                   </p>
                 </div>
 
                 <div className="border-t border-black/10 pt-5">
-                  <span className="text-xs uppercase tracking-[0.18em] text-black/35">
+                  <span className="text-xs uppercase tracking-[0.18em] text-black/60">
                     AI
                   </span>
 
-                  <p className="mt-3 text-sm leading-6 text-black/55">
+                  <p className="mt-3 text-sm leading-6 text-black/65">
                     Applied artificial intelligence and machine learning.
                   </p>
                 </div>
 
                 <div className="border-t border-black/10 pt-5">
-                  <span className="text-xs uppercase tracking-[0.18em] text-black/35">
+                  <span className="text-xs uppercase tracking-[0.18em] text-black/60">
                     Systems
                   </span>
 
-                  <p className="mt-3 text-sm leading-6 text-black/55">
+                  <p className="mt-3 text-sm leading-6 text-black/65">
                     Software architectures built for practical use.
                   </p>
                 </div>
@@ -396,7 +396,7 @@ function Insights() {
           <div className="border-t border-black/10 pt-12">
             <div className="grid gap-10 lg:grid-cols-12 lg:items-end">
               <div className="lg:col-span-8">
-                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/40">
+                <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                   Blue Scouts Group
                 </span>
 
@@ -404,7 +404,7 @@ function Insights() {
                   Good ideas become valuable when they solve real problems.
                 </h2>
 
-                <p className="mt-6 max-w-2xl text-base leading-7 text-black/50">
+                <p className="mt-6 max-w-2xl text-base leading-7 text-black/65">
                   Explore our work, learn about our approach or get in touch
                   to discuss a problem worth solving.
                 </p>

@@ -14,7 +14,7 @@ function NotFound() {
                 aria-hidden="true"
               />
 
-              <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/45">
+              <span className="text-xs font-medium uppercase tracking-[0.22em] text-black/60">
                 Page Not Found
               </span>
             </div>
@@ -22,7 +22,7 @@ function NotFound() {
             {/* Main content */}
             <div className="mt-10 grid gap-12 lg:grid-cols-12 lg:items-end">
               <div className="lg:col-span-8">
-                <p className="text-sm font-medium uppercase tracking-[0.18em] text-black/35">
+                <p className="text-sm font-medium uppercase tracking-[0.18em] text-black/60">
                   404
                 </p>
 
@@ -34,7 +34,7 @@ function NotFound() {
               </div>
 
               <div className="lg:col-span-4">
-                <p className="max-w-md text-base leading-7 text-black/55 sm:text-lg sm:leading-8">
+                <p className="max-w-md text-base leading-7 text-black/65 sm:text-lg sm:leading-8">
                   The page you're looking for may have moved, been removed,
                   or the address may be incorrect.
                 </p>
